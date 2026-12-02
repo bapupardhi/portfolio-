@@ -1,0 +1,347 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  height: 80px;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  color: white;
+}
+
+.navbar .first {
+  height: 80px;
+  width: 65%;
+  /* background-color: yellow; */
+  display: flex;
+  align-items: center;
+}
+
+.navbar .first img {
+  padding: 3px;
+  height: 60px;
+  width: 60px;
+}
+
+.first li {
+  padding-left: 30px;
+  list-style: none;
+}
+
+.first li a {
+  font-size: 20px;
+  text-decoration: none;
+  color: aliceblue;
+}
+
+.navbar .second {
+  height: 80px;
+  width: 35%;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  position: relative;
+}
+
+.navbar .second input {
+  width: 330px;
+  height: 25px;
+  border-radius: 2px;
+}
+
+.navbar .second i {
+  position: absolute;
+  right: 135px;
+  top: 40%;
+}
+
+.navbar .second button {
+  padding: 5px 30px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+
+.home {
+  height: 85vh;
+  width: 100%;
+  background-image: url(https://i.pinimg.com/736x/c8/67/3a/c8673ad4c46ade00cf3bd0049db62b16.jpg);
+  background-size: cover;
+  position: relative;
+  /* filter: grayscale(); */
+}
+
+.home h1 {
+  font-size: 100px;
+  color: aliceblue;
+  text-shadow: 0 0 10px black;
+  position: absolute;
+  top: 33%;
+  left: 14%;
+}
+
+.about {
+  height: 100vh;
+  width: 100%;
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(https://img.pikbest.com/wp/202405/press-button-a-close-up-view-of-black-keyboard-with-blue-being-pressed-by-computer-user-for-web-design-against-blurred-background-in-3d-render_9838667.jpg!w700wp);
+  background-size: cover;
+}
+
+.about .img {
+  height: 450px;
+  width: 300px;
+  overflow: hidden;
+  background-color: aqua;
+  box-shadow: 0 0 10px 2px rgb(248, 248, 248);
+}
+
+.about .img img {
+  height: inherit;
+  width: 300px;
+}
+
+.about .img img:hover {
+  transform: scale(1.3);
+  transition: 0.1s;
+}
+
+.about .para {
+  height: 410px;
+  width: 650px;
+  background-color: rgb(42, 34, 34);
+  color: white;
+  padding: 20px;
+  box-shadow: 0 0 10px 2px rgb(255, 255, 255);
+}
+
+.about .para h1 {
+  text-align: center;
+}
+
+.about .para p {
+  line-height: 25px;
+}
+
+.services {
+  min-height: 100vh;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: center;
+}
+
+.services > h1 {
+  font-size: 40px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.services .cards {
+  padding-top: 30px;
+  height: fit-content;
+  width: 90%;
+  background-color: black;
+  display: grid;
+  color: white;
+  place-items: center;
+  row-gap: 50px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.services .cards .card {
+  padding: 10px;
+  width: 300px;
+  height: 280px;
+  position: relative;
+  border-radius: 20px;
+  box-shadow: 0 0 7px 3px white;
+}
+
+.services .cards .card img {
+  height: 200px;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.services .cards .card button:first-of-type {
+  padding: 2px 10px;
+  background: linear-gradient(90deg, royalblue, lightblue, royalblue);
+  border: none;
+  position: absolute;
+  top: 180px;
+  left: 10px;
+}
+
+.services .cards .card button:last-of-type {
+  padding: 2px 5px;
+  background-color: rgb(48, 176, 48);
+  color: white;
+  font-weight: 600;
+  top: 250px;
+  right: 10px;
+}
+/* ==========================contact us=============== */
+
+.parent {
+  height: 100vh;
+  width: 100%;
+  /* background-color: aqua; */
+  display: grid;
+  /* grid-template-columns: 50% 50%; */
+  grid-template-columns: repeat(2, 1fr);
+  /* grid-template-rows: 25% 25% 25% 25%; */
+  grid-template-rows: repeat(4, 1fr);
+  gap: 10px;
+  padding: 5px;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs1O7xbOXwb7aOUNSitdHrs5A4XBzURmi8cM4ot7jekhyk2Ih5r0aVm-w&s=10);
+  background-size: cover;
+}
+
+.parent ins {
+  color: #030303;
+}
+
+.parent .child {
+  /* background-color: yellow; */
+  /* border: solid; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+}
+
+.lorem {
+  font-size: 12px;
+  color: black;
+}
+
+.parent .contact {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  color: purple;
+  font-size: 40px;
+  flex-direction: column;
+}
+
+.parent .form {
+  grid-row-start: 2;
+  grid-row-end: 5;
+  font-size: 16px;
+  box-shadow: 0px 0px 5px gray;
+  border-radius: 10px;
+  padding: 10px;
+  position: relative;
+}
+
+.parent .form form {
+  width: 100%;
+  height: 100%;
+}
+
+.form input:focus,
+.form textarea:focus {
+  outline: none;
+  border: 2px solid #6c5ce7;
+}
+
+.form input {
+  width: 200px;
+  height: 25px;
+}
+
+.form fieldset {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: 2px solid #6c5ce7;
+  border-radius: 15px;
+  padding: 35px;
+  /* background-color: white; */
+  border: none;
+}
+
+.form label {
+  display: inline-block;
+  width: 100px;
+}
+
+.form textarea {
+  width: 200px;
+  height: 60px;
+  vertical-align: top;
+}
+
+.form button:hover {
+  background-color: #4834d4;
+}
+
+.form button {
+  margin-left: 105px;
+  width: 200px;
+  height: 35px;
+}
+
+.form legend {
+  color: #030303;
+  text-align: center;
+}
+
+.form img {
+  position: absolute;
+  right: 30px;
+  top: 70px;
+  width: 250px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px gray;
+}
+
+.child .address {
+  font-size: 16px;
+  text-align: left;
+}
+
+.address h3 {
+  font-size: 23px;
+}
+
+.address p {
+  font-size: 20px;
+}
+
+.child .icon {
+  size: 5px;
+}
+
+.icon div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon p {
+  font-size: 15px;
+  margin-left: 2px;
+}
+
+iframe {
+  border-radius: 10px;
+  box-shadow: 0px 0px 2px gray;
+}
